@@ -11,6 +11,10 @@ git clone https://github.com/pretzlchaotl/hue_object.git
 cd hue_object
 pip install .
 ```
+If you're using an android app like Pydroid, you may have to use:
+```
+pip install https://github.com/pretzlchaotl/hue_object/archive/refs/heads/main.zip --no-build-isolation
+```
 
 ## Usage
 
