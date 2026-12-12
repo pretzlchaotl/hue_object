@@ -1,2 +1,31 @@
 # hue_object
-This is just a small module defining the Hue class, which is a mathematical object based on human color perception, intended to open the door to a number line with three degrees of polarity instead of the familiar two of the real numbers.  They act a bit like numbers along the complex unit circle.
+
+A lightweight C++ Python extension implementing a custom `Hue` type.
+
+## Installation
+
+Requires a C++17-compatible compiler. Clone the repository and install via `pip`:
+
+```bash
+git clone https://github.com/pretzlchaotl/hue_object.git
+cd hue_object
+pip install .
+```
+
+## Usage
+
+```python
+from huecore import hue
+
+p = hue('r')
+q = hue('y')
+print(f"\n{p = !s}\n{q = !s}\n{p * q = !s}\n{repr(p*q) = !s}")
+
+output:
+p = r
+q = y
+p * q = m
+repr(p*q) = hue(5.000000)
+
+
+```
